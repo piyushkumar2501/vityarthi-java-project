@@ -1,0 +1,4 @@
+id,regNo,fullName,email,status,enrollmentDate
+S001,2023REG001,John Doe,john.doe@example.com,active,2023-09-01
+S002,2023REG002,Jane Smith,jane.smith@example.com,active,2023-09-01
+S003,2023REG003,Emily Johnson,emily.johnson@example.com,inactive,2022-09-01
